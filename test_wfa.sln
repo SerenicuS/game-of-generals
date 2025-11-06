@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "test_wfa", "test_wfa\test_wfa.csproj", "{54735153-6AFA-4A23-AA53-A2F166E94D71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{54735153-6AFA-4A23-AA53-A2F166E94D71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54735153-6AFA-4A23-AA53-A2F166E94D71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54735153-6AFA-4A23-AA53-A2F166E94D71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54735153-6AFA-4A23-AA53-A2F166E94D71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

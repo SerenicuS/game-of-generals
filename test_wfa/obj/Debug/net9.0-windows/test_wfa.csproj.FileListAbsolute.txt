@@ -1,0 +1,16 @@
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\bin\Debug\net9.0-windows\test_wfa.exe
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\bin\Debug\net9.0-windows\test_wfa.deps.json
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\bin\Debug\net9.0-windows\test_wfa.runtimeconfig.json
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\bin\Debug\net9.0-windows\test_wfa.dll
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\bin\Debug\net9.0-windows\test_wfa.pdb
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.GeneratedMSBuildEditorConfig.editorconfig
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.AssemblyInfoInputs.cache
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.AssemblyInfo.cs
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.csproj.CoreCompileInputs.cache
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.dll
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\refint\test_wfa.dll
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.pdb
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.genruntimeconfig.cache
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\ref\test_wfa.dll
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.csproj.GenerateResource.cache
+D:\Jetbrains_IDE_Projects\rider\test_wfa\test_wfa\obj\Debug\net9.0-windows\test_wfa.StartForm.resources
